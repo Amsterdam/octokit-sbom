@@ -1,1 +1,1 @@
-export * from './sbom'
+export * from './sbom.js'
